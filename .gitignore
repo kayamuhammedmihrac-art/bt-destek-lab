@@ -1,0 +1,4 @@
+cikti/
+*.csv
+*.html
+!docs/ornek-cikti.csv
